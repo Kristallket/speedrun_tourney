@@ -1,0 +1,15 @@
+tellraw @s ["",{"text":"=== Справка: Секреты (Secrets) ===","color":"gold","bold":true}]
+tellraw @s ["",{"text":"• Поставить секретку: ","color":"gray"},{"text":"/function secrets:spawn_head","color":"green","clickEvent":{"action":"suggest_command","value":"/function secrets:spawn_head"},"hoverEvent":{"action":"show_text","value":"Нажмите, чтобы вставить в чат"}}]
+tellraw @s ["",{"text":"• Восстановить все точки: ","color":"gray"},{"text":"/function secrets:restore_all","color":"aqua","clickEvent":{"action":"suggest_command","value":"/function secrets:restore_all"},"hoverEvent":{"action":"show_text","value":"Нажмите, чтобы вставить в чат"}}]
+tellraw @s ["",{"text":"• Удалить все точки: ","color":"gray"},{"text":"/function secrets:clear_all","color":"red","clickEvent":{"action":"suggest_command","value":"/function secrets:clear_all"},"hoverEvent":{"action":"show_text","value":"Нажмите, чтобы вставить в чат"}}]
+tellraw @s ["",{"text":"• Изменить очки (рядом): ","color":"gray"},{"text":"/scoreboard players set @e[tag=secret_anchor,distance=..2] SecretValue 50","color":"yellow","clickEvent":{"action":"suggest_command","value":"/scoreboard players set @e[tag=secret_anchor,distance=..2] SecretValue 50"}}]
+tellraw @s ["",{"text":"• Сменить Base64 (через КБ): ","color":"gray"},{"text":"/data modify entity @e[tag=secret_anchor,distance=..4,limit=1] data.SkullOwner.Properties.textures[0].Value set value \"\"","color":"light_purple","clickEvent":{"action":"suggest_command","value":"/data modify entity @e[tag=secret_anchor,distance=..4,limit=1] data.SkullOwner.Properties.textures[0].Value set value \"\""}}]
+
+tellraw @s ["",{"text":"\n=== Справка: Турнир (Tourney) ===","color":"gold","bold":true}]
+tellraw @s ["",{"text":"• Начать гонку (старт таймера): ","color":"gray"},{"text":"/function tourney:start","color":"green","clickEvent":{"action":"suggest_command","value":"/function tourney:start"},"hoverEvent":{"action":"show_text","value":"Сбрасывает статистику и запускает таймер"}}]
+tellraw @s ["",{"text":"• Итоги и остановка таймера: ","color":"gray"},{"text":"/function tourney:results","color":"yellow","clickEvent":{"action":"suggest_command","value":"/function tourney:results"},"hoverEvent":{"action":"show_text","value":"Останавливает игру и выводит время финиша команд"}}]
+tellraw @s ["",{"text":"• Полный сброс игры и игроков: ","color":"gray"},{"text":"/function tourney:reset","color":"red","clickEvent":{"action":"suggest_command","value":"/function tourney:reset"},"hoverEvent":{"action":"show_text","value":"Очищает очки, ачивки, инвентарь и сбрасывает таймер"}}]
+
+tellraw @s ["",{"text":"\n=== Быстрые команды вывода таблиц ===","color":"gold","bold":true}]
+tellraw @s ["",{"text":"• Сайдбар: Очки команд | ","color":"gray"},{"text":"[Включить]","color":"aqua","clickEvent":{"action":"run_command","value":"/scoreboard objectives setdisplay sidebar TeamPoints"}}]
+tellraw @s ["",{"text":"• Сайдбар: Личные очки | ","color":"gray"},{"text":"[Включить]","color":"aqua","clickEvent":{"action":"run_command","value":"/scoreboard objectives setdisplay sidebar Points"}}]
